@@ -1,0 +1,7 @@
+ROCK'N RHÔNE — POC WebAR
+1. Ouvrir https://hiukim.github.io/mind-ar-js-doc/tools/compile/ sur ordinateur.
+2. Importer cible.jpg, cliquer Start puis Download pour obtenir targets.mind.
+3. Héberger index.html et targets.mind sur un site HTTPS (hébergement statique). Les bibliothèques Three.js et MindAR sont chargées via Internet.
+4. Sur le smartphone, ouvrir la page HTTPS. Sélectionner le fichier targets.mind (à transférer sur le téléphone au préalable), cliquer Scanner et autoriser la caméra. Viser le centre de l'étiquette de face, dans une lumière diffuse.
+5. Le bouton Démo 3D permet de voir le personnage provisoire sans caméra.
+Diamètre fourni : 81,5 mm. Le suivi est planaire et utilise une portion de la photo de face, pas un modèle cylindrique. Tester sur bouteille réelle, avec variations de distance et d'angle. Le personnage est un modèle géométrique provisoire et non une reproduction fidèle du dessin. Aucun test caméra réel n'a été effectué. Prototype sans son. Si le suivi est perdu, la scène disparaît et redémarre à la prochaine reconnaissance.
